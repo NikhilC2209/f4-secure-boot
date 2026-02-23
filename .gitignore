@@ -1,0 +1,21 @@
+# Build outputs
+  **/Debug/
+  **/Release/
+
+  # Toolchain artifacts
+  *.elf
+  *.hex
+  *.bin
+  *.map
+  *.list
+  *.o
+  *.d
+  *.su
+  *.cyclo
+
+  # Logs/temp
+  *.log
+  *.tmp
+
+  # Optional IDE launch configs
+  *.launch
