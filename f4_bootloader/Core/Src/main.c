@@ -140,8 +140,9 @@ int main(void)
   int force_boot = is_force_boot_requested();
   GPIO_PinState pa0 = HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_0);
   int valid = app_is_valid();
+  int app_err = app_validation_error();
 
-  printf("BOOT: PA0=%d force_boot=%d app_valid=%d\r\n", (int)pa0, force_boot, valid);
+  printf("BOOT: PA0=%d force_boot=%d app_valid=%d err=%d\r\n", (int)pa0, force_boot, valid, app_err);
   HAL_Delay(200);
 
   if (!force_boot && valid) {

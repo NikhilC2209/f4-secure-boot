@@ -1,2 +1,8 @@
-../Core/Src/boot_jump.c:11:5:app_is_valid	5
-../Core/Src/boot_jump.c:24:6:jump_to_app	2
+../Core/Src/boot_jump.c:58:21:sha256_transform	4
+../Core/Src/boot_jump.c:104:21:sha256_init	1
+../Core/Src/boot_jump.c:118:21:sha256_update	4
+../Core/Src/boot_jump.c:133:21:sha256_final	5
+../Core/Src/boot_jump.c:174:12:app_hash_matches	2
+../Core/Src/boot_jump.c:197:5:app_validation_error	1
+../Core/Src/boot_jump.c:202:5:app_is_valid	12
+../Core/Src/boot_jump.c:247:6:jump_to_app	2

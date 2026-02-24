@@ -19,6 +19,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "usb_host.h"
+#include "app_image.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -33,6 +34,7 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
+#define APP_FIRMWARE_VERSION 0x00000001UL
 
 /* USER CODE END PD */
 
@@ -69,6 +71,15 @@ void MX_USB_HOST_Process(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+__attribute__((used, section(".app_header"), aligned(4)))
+const app_image_header_t g_app_image_header = {
+  .magic = APP_IMAGE_MAGIC,
+  .header_version = APP_HEADER_VERSION,
+  .firmware_version = APP_FIRMWARE_VERSION,
+  .image_size_bytes = 0U,
+  .image_hash = {0},
+  .signature = {0}
+};
 
 int _write(int file, char *ptr, int len)
 {

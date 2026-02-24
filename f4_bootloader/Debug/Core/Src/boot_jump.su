@@ -1,2 +1,8 @@
-../Core/Src/boot_jump.c:11:5:app_is_valid	16	static
-../Core/Src/boot_jump.c:24:6:jump_to_app	40	static,ignoring_inline_asm
+../Core/Src/boot_jump.c:58:21:sha256_transform	336	static
+../Core/Src/boot_jump.c:104:21:sha256_init	0	static
+../Core/Src/boot_jump.c:118:21:sha256_update	24	static
+../Core/Src/boot_jump.c:133:21:sha256_final	16	static
+../Core/Src/boot_jump.c:174:12:app_hash_matches	208	static
+../Core/Src/boot_jump.c:197:5:app_validation_error	4	static
+../Core/Src/boot_jump.c:202:5:app_is_valid	24	static
+../Core/Src/boot_jump.c:247:6:jump_to_app	40	static,ignoring_inline_asm

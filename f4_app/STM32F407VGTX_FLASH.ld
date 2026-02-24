@@ -61,6 +61,14 @@ SECTIONS
     . = ALIGN(4);
   } >FLASH
 
+  /* Fixed app metadata header used by bootloader validation/signing */
+  .app_header ORIGIN(FLASH) + 0x200 :
+  {
+    . = ALIGN(4);
+    KEEP(*(.app_header))
+    . = ALIGN(4);
+  } >FLASH
+
   /* The program code and other data into "FLASH" Rom type memory */
   .text :
   {
